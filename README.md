@@ -68,9 +68,9 @@ Content-Type: application/json
 
 ```json
 {
-  "name": "Алексей Смирнов",
-  "email": "alex@example.com",
-  "phone": "+7 900 000-00-00",
+  "name": "Владислав Хайбуллов",
+  "email": "khaybullov.v.r@edu.mirea.ru",
+  "phone": "+7 977 782-60-30",
   "city": "Москва",
   "address": "ул. Примерная, 1"
 }
